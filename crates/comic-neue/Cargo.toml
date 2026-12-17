@@ -1,0 +1,24 @@
+[package]
+name = "comic-neue"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Comic Neue typeface as embedded font assets for the Smearor ecosystem - 6 variants behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["bold", "bold-italic", "italic", "light", "light-italic", "regular"]
+bold = []
+bold-italic = []
+italic = []
+light = []
+light-italic = []
+regular = []
+
+[dependencies]
+smearor-commons-font.workspace = true
